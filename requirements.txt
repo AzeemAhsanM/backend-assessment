@@ -1,0 +1,6 @@
+Django==4.2.13
+celery==5.3.6
+redis==5.0.1
+django-silk==5.1.0
+django-celery-results==2.5.1
+kombu==5.3.4
